@@ -1,0 +1,154 @@
+[
+  {
+    "targets": [
+      "http://102.222.132.153:8095"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "public"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "app-direct"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/auth"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "auth",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/referencedata"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "referencedata",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/requisition"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "requisition",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/fulfillment"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "fulfillment",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/notification"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "notification",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/stockmanagement"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "stockmanagement",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/report"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "report",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/cce"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "cce",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/hapifhir"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "hapifhir",
+      "__scrape_interval__": "60s"
+    }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/diagnostics"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "diagnostics",
+      "__scrape_interval__": "60s"
+    }
+  }
+]
