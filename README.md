@@ -27,9 +27,10 @@ To connect a new implementation, see
 | `rdc` | `prod` | Production | https://www.logimev.cd | `#notifications-rdc-prod` |
 | `rdc` | `uat` | UAT | https://uat.logimev.cd | `#notifications-rdc-uat` |
 | `rdc` | `dev` | DEV | https://dev.logimev.cd | — (dev is muted) |
+| `eswatini` | `uat` | Test | http://102.222.132.153:8095 | `#notifications-eswatini-test` |
 
 `environment` is the package's fixed enum (`prod|uat|staging|dev`), so the core
-environments are mapped onto it. Gambia's, Malawi's, SELV's and RDC's alerts route to their own channels
+environments are mapped onto it. Gambia's, Malawi's, SELV's, RDC's and Eswatini's alerts route to their own channels
 through `alertmanager/overlay/` (webhooks in the host `.env`). Alerts with no `environment` (the stack's own
 `meta-*` jobs) go to the default webhook, set to the demo channel.
 
