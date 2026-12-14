@@ -150,16 +150,6 @@
   },
   {
     "targets": [
-      "https://uat-reporting.logimev.cd"
-    ],
-    "labels": {
-      "app": "openlmis",
-      "deployment": "rdc",
-      "environment": "uat"
-    }
-  },
-  {
-    "targets": [
       "https://www.logimev.cd"
     ],
     "labels": {
@@ -305,16 +295,6 @@
       "service": "cce",
       "module": "http_2xx_insecure",
       "__scrape_interval__": "60s"
-    }
-  },
-  {
-    "targets": [
-      "https://reporting.logimev.cd"
-    ],
-    "labels": {
-      "app": "openlmis",
-      "deployment": "rdc",
-      "environment": "prod"
     }
   },
   {
