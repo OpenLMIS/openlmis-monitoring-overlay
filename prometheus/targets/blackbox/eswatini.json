@@ -150,5 +150,18 @@
       "service": "diagnostics",
       "__scrape_interval__": "60s"
     }
+  },
+  {
+    "targets": [
+      "http://102.222.132.153:8095/common"
+    ],
+    "labels": {
+      "app": "openlmis",
+      "deployment": "eswatini",
+      "environment": "uat",
+      "check": "service",
+      "service": "common",
+      "__scrape_interval__": "60s"
+    }
   }
 ]
